@@ -1,5 +1,5 @@
 // Mock data for development
-import { User, Household, Task, CategoryInfo } from './types';
+import { User, Household, Task, CategoryInfo, UserId } from './types';
 
 // Current user
 export const currentUser: User = {
